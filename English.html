@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>The Letter to the Future</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Georgia', serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+
+    /* خلفية احترافية + غروب */
+    background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1920&q=80')
+    center/cover no-repeat;
+}
+
+.container{
+    width:90%;
+    max-width:800px;
+    padding:40px;
+    border-radius:20px;
+
+    /* Glass effect */
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border:1px solid rgba(255,255,255,0.2);
+    box-shadow:0 20px 60px rgba(0,0,0,0.5);
+
+    animation: fadeIn 2s ease;
+}
+
+h1{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:20px;
+    color:#ffd59e;
+    letter-spacing:1px;
+}
+
+p{
+    font-size:1.2rem;
+    line-height:1.9;
+    margin-bottom:20px;
+    text-align:justify;
+}
+
+p:first-letter{
+    font-size:3rem;
+    float:left;
+    margin-right:10px;
+    color:#ffb347;
+    font-weight:bold;
+}
+
+.signature{
+    text-align:center;
+    margin-top:30px;
+    font-style:italic;
+    color:#ddd;
+}
+
+/* زر بسيط */
+button{
+    display:block;
+    margin:20px auto 0;
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#ffb347;
+    color:#000;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* حركة دخول */
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>The Letter to the Future</h1>
+
+    <p>
+    One evening, Emma found an old notebook. On the first page, she wrote a letter to her future self. She wrote about the places she wanted to visit, the people she hoped to meet, and the skills she wanted to learn. She didn't know if everything would happen, but writing those dreams made her smile.
+    </p>
+
+    <p>
+    She closed the notebook and promised herself to take one small step every day. Years later, she opened it again. Some dreams had come true, some had changed, and some were still waiting. But she was happy because she had never stopped moving forward.
+    </p>
+
+    <div class="signature">
+        — A letter written by dreams ✨
+    </div>
+
+    <button onclick="window.print()">Print / Save</button>
+</div>
+
+</body>
+</html>
